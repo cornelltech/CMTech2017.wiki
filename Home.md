@@ -9,14 +9,14 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |4<br/>|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Quora, Scratch| ||
 |5<br/>|[Bernstein 13](#bernstein13), [Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr| | |
 |6<br/>|[Boyd 12](#boyd12), [Ma](#maInSub)|YikYak, 4chan, Whisper | | 3/7 last day for planning feedback for Assignment 1 |
-|7<br/>|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org| |**[Social data explorer](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-1:-Social-Explorer) assignment due!**|
+|7<br/>|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org| |**[Social data explorer]() assignment due 3/14!**|
 |8<br/>|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), Quartz App, [Medium](http://medium.com) | | |
-|9<br/>|[Tang 16](#tang16)|YouNow, Flickr, YouTube, Soundcloud | |**[Design assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-2:-Design) due 4/7! (class presentations)**|
+|9<br/>|[Tang 16](#tang16)|YouNow, Flickr, YouTube, Soundcloud | |**[Design assignment]() due 4/7! (class presentations)**|
 |10<br/>|[Konstan 12](#konstan12)|Netflix, Hulu, Amazon Video | ||
 |11<br/>|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm| |Data Analysis: last day for planning feedback |
 |12<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [NeighborGoods](http://neighborgoods.net/)| ||
-|13<br/>||||| Class Presentations ([Data Analysis Assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-3:-Data-Analysis)) |
-|14<br/>||||| [Data Analysis Assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-3:-Data-Analysis) due|
+|13<br/>||||| Class Presentations ([Data Analysis Assignment]()) |
+|14<br/>||||| [Data Analysis Assignment]() due|
 
 ## Core Readings
 
