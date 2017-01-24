@@ -1,20 +1,20 @@
 READING AND SYSTEMS SUBJECT TO CHANGE 
 
-| Week | Read | Services | Respond | Presentation | Assignment Due |
-|:----:|:------|:----------:|:----------------:|:-------------|:---------------|
+| Week | Read | Services  | Presentation | Assignment Due |
+|:----:|:------|:----------:|:-------------|:---------------|
 |0||||||
-|1<br/>(1/31)|[Hollan 92](#hollan92)<br/>|Skype, Snapchat, Facebook Messenger, [Yo](https://www.justyo.co/) | [here](http://goo.gl/forms/UKxrSxSs81)|Harrison, Omri||
-|2<br/>|[Grudin 94](#grudin94)|Slack, WhatsApp, Trello, [Etherpad](http://etherpad.org/), [Uber Conference](https://www.uberconference.com/)|[here](http://goo.gl/forms/ZmwIHPm6hw)|Huai-Che, Claire|
-|3<br/>|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Mac Rumors forums](http://forums.macrumors.com/), [Reddit Books](http://www.reddit.com/r/books/), [GoodReads](http://www.goodreads.com/), [BeerAdvocate](http://www.beeradvocate.com/), [Chamber of Secrets](http://www.cosforums.com/)|[here](http://goo.gl/forms/gBvHrA6yiw)|Inna, Liudan||
-|4<br/>|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Quora, Scratch|[here](http://goo.gl/forms/xH7PRMxXtP)|Hsiao-Ching, Mengjue||
-|5<br/>|[Bernstein 13](#bernstein13), [Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr|[here](http://goo.gl/forms/cep4EPaqu6)|Praveen, Rishav| |
-|6<br/>|[Boyd 12](#boyd12), [Ma](#maInSub)|YikYak, 4chan, Whisper |[here](http://goo.gl/forms/osXooc4S1D)|Bhagyasri| 3/7 last day for planning feedback for Assignment 1 |
-|7<br/>|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org|[here](http://goo.gl/forms/jWirLEayJx)|Shreyas, Yilin|**[Social data explorer](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-1:-Social-Explorer) assignment due!**|
-|8<br/>|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), Quartz App, [Medium](http://medium.com) |[here](http://goo.gl/forms/pTcpuF20OR) |Zaid, He| |
-|9<br/>|[Tang 16](#tang16)|YouNow, Flickr, YouTube, Soundcloud |[here](http://goo.gl/forms/0547dRQ9Pr) |Hannah|**[Design assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-2:-Design) due 4/7! (class presentations)**|
-|10<br/>|[Konstan 12](#konstan12)|Netflix, Hulu, Amazon Video |[here](http://goo.gl/forms/KIUcrZujB1)|Jacqueline||
-|11<br/>|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm|[here](http://goo.gl/forms/zPcnrEWSxJ)|Sindhu, Thomas|Data Analysis: last day for planning feedback |
-|12<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [NeighborGoods](http://neighborgoods.net/)|[here](http://goo.gl/forms/drVJMPbngN)|Yihan, Sasinda||
+|1<br/>|[Hollan 92](#hollan92)<br/>|Skype, Snapchat, Facebook Messenger, Beam | | |
+|2<br/>|[Grudin 94](#grudin94)|Slack, WhatsApp, Trello, [Uber Conference](https://www.uberconference.com/)| | |
+|3<br/>|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Reddit Books](http://www.reddit.com/r/books/), [GoodReads](http://www.goodreads.com/), [BeerAdvocate](http://www.beeradvocate.com/), [Chamber of Secrets](http://www.cosforums.com/)| ||
+|4<br/>|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Quora, Scratch| ||
+|5<br/>|[Bernstein 13](#bernstein13), [Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr| | |
+|6<br/>|[Boyd 12](#boyd12), [Ma](#maInSub)|YikYak, 4chan, Whisper | | 3/7 last day for planning feedback for Assignment 1 |
+|7<br/>|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org| |**[Social data explorer](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-1:-Social-Explorer) assignment due!**|
+|8<br/>|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), Quartz App, [Medium](http://medium.com) | | |
+|9<br/>|[Tang 16](#tang16)|YouNow, Flickr, YouTube, Soundcloud | |**[Design assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-2:-Design) due 4/7! (class presentations)**|
+|10<br/>|[Konstan 12](#konstan12)|Netflix, Hulu, Amazon Video | ||
+|11<br/>|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm| |Data Analysis: last day for planning feedback |
+|12<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [NeighborGoods](http://neighborgoods.net/)| ||
 |13<br/>||||| Class Presentations ([Data Analysis Assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-3:-Data-Analysis)) |
 |14<br/>||||| [Data Analysis Assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-3:-Data-Analysis) due|
 
