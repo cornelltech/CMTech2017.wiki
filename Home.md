@@ -5,13 +5,13 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |0||||||
 |1<br/>|[Hollan 92](#hollan92)<br/>|Skype, Snapchat, Facebook Messenger, Beam | | |
 |2<br/>|[Grudin 94](#grudin94)|Slack, WhatsApp, Trello, Oculus Rooms, [Uber Conference](https://www.uberconference.com/)| | |
-|3<br/>|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Reddit Books](http://www.reddit.com/r/books/), [GoodReads](http://www.goodreads.com/), [BeerAdvocate](http://www.beeradvocate.com/), [Chamber of Secrets](http://www.cosforums.com/)| ||
+|3<br/>|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [GoodReads](http://www.goodreads.com/), [BeerAdvocate](http://www.beeradvocate.com/), [Chamber of Secrets](http://www.cosforums.com/), [AndroidPIT](https://play.google.com/store/apps/details?id=de.androidpit.app&hl=en) (Android), [LinkedIn Groups](https://itunes.apple.com/us/app/linkedin-groups/id1015643656?mt=8) (iOS)| ||
 |4<br/>|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Quora, Scratch| ||
-|5<br/>|[Bernstein 13](#bernstein13), [Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr| | |
-|6<br/>|[Boyd 12](#boyd12), [Ma](#maInSub)|YikYak, 4chan, Whisper | | 3/7 last day for planning feedback for Assignment 1 |
+|5<br/>|[Bernstein 13](#bernstein13), [Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr, Instagram| | |
+|6<br/>|[Boyd 12](#boyd12), [Ma](#ma17)|YikYak, 4chan, Whisper | | 3/7 last day for planning feedback for Assignment 1 |
 |7<br/>|[Teodoro 14](#teodoro14)|Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org| |**[Social data explorer]() assignment due 3/14!**|
-|8<br/>|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), Quartz App, [Medium](http://medium.com) | | |
-|9<br/>|[Konstan 12](#konstan12)|Flickr, YouTube, Soundcloud | |**[Design assignment]() due 4/11! (class presentations)**|
+|8<br/>|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [Quartz App](https://itunes.apple.com/us/app/quartz-news-in-a-whole-new-way/id1076683233?mt=8) (iPhone), [SmartNews](https://play.google.com/store/apps/details?id=jp.gocro.smartnews.android&hl=en) (Android) | | |
+|9<br/>|[Konstan 12](#konstan12)|Flickr, YouTube, Soundcloud, Instagram | |**[Design assignment]() due 4/11! (class presentations)**|
 |10<br/>|[Tang 16](#tang16)|YouNow, Periscope, Facebook Live, Twitch | | |
 |11<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [Via](https://ridewithvia.com/) | | Data Analysis: last day for planning feedback |
 |12<br/>||||| Class Presentations ([Data Analysis Assignment]()) |
@@ -28,7 +28,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |5<br/>|  <a name="bernstein13"></a>Bernstein, Michael S. and Bakshy, Eytan and Burke, Moira and Karrer, Brian. 2013. [Quantifying the Invisible Audience in Social Networks](https://confluence.cornell.edu/download/attachments/301957968/invisibleaudience.pdf?api=v2). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '13). |
 | | <a name="naaman10"></a>Naaman, Mor and Boase, Jeffrey and Lai, Chih-Hui. [Is It Really About Me?: Message Content in Social Awareness Streams](https://confluence.cornell.edu/download/attachments/301957968/naamanCSCW10.pdf?api=v2). In Proceedings of the 2010 ACM Conference on Computer Supported Cooperative Work (CSCW '10).|
 |6<br/>| <a name="boyd12"></a>danah boyd. 2012. [The politics of "real names"](https://confluence.cornell.edu/download/attachments/301957968/boyd12.pdf?api=v2). Commun. ACM 55, 8 (August 2012). |
-|  | <a name="maInSub"></a> Xiao Ma, Nazanin Andalibi, Louise Barkhuus, Mor Naaman. "People are Either too Fake or too Real": Opportunities and Challenges in Tie-Based Anonymity. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '17)|
+|  | <a name="ma17"></a> Xiao Ma, Nazanin Andalibi, Louise Barkhuus, Mor Naaman. "People are Either too Fake or too Real": Opportunities and Challenges in Tie-Based Anonymity. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '17)|
 |7<br/>|<a name="teodoro14"></a>Rannie Teodoro, Pinar Ozturk, Mor Naaman, Winter Mason, and Janne Lindqvist. 2014. [The motivations and experiences of the on-demand mobile workforce](https://confluence.cornell.edu/download/attachments/301957968/teodoro14.pdf?api=v2). In Proceedings of the 17th ACM conference on Computer supported cooperative work & social computing (CSCW '14).|
 |8<br/>|<a name="gilbert13"></a>Eric Gilbert. 2013. [Widespread underprovision on Reddit](https://confluence.cornell.edu/download/attachments/301957968/gilbert13.pdf?api=v2). In Proceedings of the 2013 conference on Computer supported cooperative work (CSCW '13).|
 |9<br/>| <a name="konstan12"></a>Konstan, Joseph A., and John Riedl. [Recommender systems: from algorithms to user experience](https://confluence.cornell.edu/download/attachments/301957968/konstan12.pdf?api=v2). User Modeling and User-Adapted Interaction 22, no. 1-2 (2012): 101-123.|
