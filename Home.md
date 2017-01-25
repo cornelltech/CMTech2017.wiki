@@ -11,9 +11,9 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |6<br/>|[Boyd 12](#boyd12), [Ma](#maInSub)|YikYak, 4chan, Whisper | | 3/7 last day for planning feedback for Assignment 1 |
 |7<br/>|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org| |**[Social data explorer]() assignment due 3/14!**|
 |8<br/>|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), Quartz App, [Medium](http://medium.com) | | |
-|9<br/>|[Tang 16](#tang16)|YouNow, Flickr, YouTube, Soundcloud | |**[Design assignment]() due 4/7! (class presentations)**|
-|10<br/>|[Konstan 12](#konstan12)|Netflix, Hulu, Amazon Video | ||
-|11<br/>|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm| |Data Analysis: last day for planning feedback |
+|9<br/>|[Tang 16](#tang16)|Flickr, YouTube, Soundcloud | |**[Design assignment]() due 4/7! (class presentations)**|
+|10<br/>|[Konstan 12](#konstan12)|YouNow, Periscope, Facebook Live | | |
+|11<br/>| TBD | TBD | | Data Analysis: last day for planning feedback |
 |12<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [NeighborGoods](http://neighborgoods.net/)| ||
 |13<br/>||||| Class Presentations ([Data Analysis Assignment]()) |
 |14<br/>||||| [Data Analysis Assignment]() due|
