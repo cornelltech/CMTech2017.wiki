@@ -1,6 +1,6 @@
 READING AND SYSTEMS SUBJECT TO CHANGE 
 
-| Week | Read | Services  | Presentation | Assignment Due |
+| Week | Read | Services  | Who's Presenting | Assignment Due |
 |:----:|:------|:----------:|:-------------|:---------------|
 |0||||||
 |1<br/>|[Hollan 92](#hollan92)<br/>|Skype, Snapchat, Facebook Messenger, Beam | | |
@@ -11,12 +11,11 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |6<br/>|[Boyd 12](#boyd12), [Ma](#maInSub)|YikYak, 4chan, Whisper | | 3/7 last day for planning feedback for Assignment 1 |
 |7<br/>|[Teodoro 14](#teodoro14)|Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org| |**[Social data explorer]() assignment due 3/14!**|
 |8<br/>|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), Quartz App, [Medium](http://medium.com) | | |
-|9<br/>|[Tang 16](#tang16)|Flickr, YouTube, Soundcloud | |**[Design assignment]() due 4/11! (class presentations)**|
-|10<br/>|[Konstan 12](#konstan12)|YouNow, Periscope, Facebook Live | | |
-|11<br/>| TBD | TBD | | Data Analysis: last day for planning feedback |
-|12<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [Via](https://ridewithvia.com/) | ||
-|13<br/>||||| Class Presentations ([Data Analysis Assignment]()) |
-|14<br/>||||| [Data Analysis Assignment]() due|
+|9<br/>|[Konstan 12](#konstan12)|Flickr, YouTube, Soundcloud | |**[Design assignment]() due 4/11! (class presentations)**|
+|10<br/>|[Tang 16](#tang16)|YouNow, Periscope, Facebook Live, Twitch | | |
+|11<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [Via](https://ridewithvia.com/) | | Data Analysis: last day for planning feedback |
+|12<br/>||||| Class Presentations ([Data Analysis Assignment]()) |
+|||||| [Data Analysis Assignment]() due 5/9|
 
 ## Core Readings
 
@@ -26,15 +25,15 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |2<br/>|<a name="grudin94"></a>Jonathan Grudin. 1994. [Groupware and social dynamics: eight challenges for developers](https://www.lri.fr/~mbl/ENS/CSCW/2013/papers/Grudin-CACM-94.pdf). Communications of the ACM 37, 1.|
 |3<br/>|<a name="kraut12"></a>Kraut, Robert E., Paul Resnick. Building successful online communities: Evidence-based social design. MIT Press, 2012. [Chapter 1](http://kraut.hciresearch.org/sites/kraut.hciresearch.org/files/articles/Resnick10-Intro-current.pdf) (confluence [link](https://confluence.cornell.edu/download/attachments/301957968/resnick10.pdf?api=v2)).|
 |4<br/>|<a name="preece09"></a>Preece, J. and B. Shneiderman (2009) [The Reader-to-Leader Framework: Motivating Technology-Mediated Social Participation](https://confluence.cornell.edu/download/attachments/301957968/preece09.pdf?api=v2), AIS Transactions on Human-Computer Interaction, (1) 1, pp. 13-32 |
-|5<br/>| - <a name="bernstein13"></a>Bernstein, Michael S. and Bakshy, Eytan and Burke, Moira and Karrer, Brian. 2013. [Quantifying the Invisible Audience in Social Networks](https://confluence.cornell.edu/download/attachments/301957968/invisibleaudience.pdf?api=v2). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '13).<br/> - <a name="naaman10"></a>Naaman, Mor and Boase, Jeffrey and Lai, Chih-Hui. [Is It Really About Me?: Message Content in Social Awareness Streams](https://confluence.cornell.edu/download/attachments/301957968/naamanCSCW10.pdf?api=v2). In Proceedings of the 2010 ACM Conference on Computer Supported Cooperative Work (CSCW '10).|
+|5<br/>|  <a name="bernstein13"></a>Bernstein, Michael S. and Bakshy, Eytan and Burke, Moira and Karrer, Brian. 2013. [Quantifying the Invisible Audience in Social Networks](https://confluence.cornell.edu/download/attachments/301957968/invisibleaudience.pdf?api=v2). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '13). |
+| | <a name="naaman10"></a>Naaman, Mor and Boase, Jeffrey and Lai, Chih-Hui. [Is It Really About Me?: Message Content in Social Awareness Streams](https://confluence.cornell.edu/download/attachments/301957968/naamanCSCW10.pdf?api=v2). In Proceedings of the 2010 ACM Conference on Computer Supported Cooperative Work (CSCW '10).|
 |6<br/>| <a name="boyd12"></a>danah boyd. 2012. [The politics of "real names"](https://confluence.cornell.edu/download/attachments/301957968/boyd12.pdf?api=v2). Commun. ACM 55, 8 (August 2012). |
 |  | <a name="maInSub"></a> Xiao Ma, Nazanin Andalibi, Louise Barkhuus, Mor Naaman. "People are Either too Fake or too Real": Opportunities and Challenges in Tie-Based Anonymity. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '17)|
 |7<br/>|<a name="teodoro14"></a>Rannie Teodoro, Pinar Ozturk, Mor Naaman, Winter Mason, and Janne Lindqvist. 2014. [The motivations and experiences of the on-demand mobile workforce](https://confluence.cornell.edu/download/attachments/301957968/teodoro14.pdf?api=v2). In Proceedings of the 17th ACM conference on Computer supported cooperative work & social computing (CSCW '14).|
 |8<br/>|<a name="gilbert13"></a>Eric Gilbert. 2013. [Widespread underprovision on Reddit](https://confluence.cornell.edu/download/attachments/301957968/gilbert13.pdf?api=v2). In Proceedings of the 2013 conference on Computer supported cooperative work (CSCW '13).|
-|9<br/>|<a name="tang16"></a>John C. Tang, Gina Venolia, and Kori Inkpen. [Meerkat and Periscope: I Stream, You Stream, Apps Stream for Live Streams](https://confluence.cornell.edu/download/attachments/301957968/tang2016.pdf?api=v2). (CHI '16), in press.|
-|10<br/>| <a name="konstan12"></a>Konstan, Joseph A., and John Riedl. [Recommender systems: from algorithms to user experience](https://confluence.cornell.edu/download/attachments/301957968/konstan12.pdf?api=v2). User Modeling and User-Adapted Interaction 22, no. 1-2 (2012): 101-123.|
-|11<br/>|<a name="masden14"></a>Masden, Christina A. and Grevet, Catherine and Grinter, Rebecca E. and Gilbert, Eric and Edwards, W. Keith (CHI '14) [Tensions in Scaling-up Community Social Media: A Multi-neighborhood Study of Nextdoor](https://confluence.cornell.edu/download/attachments/301957968/masden14.pdf?api=v2)|
-|12<br/>|<a name="lampinen13"></a>Lampinen, Airi, Vilma Lehtinen, Coye Cheshire, and Emmi Suhonen. (CSCW '13) [Indebtedness and reciprocity in local online exchange](https://confluence.cornell.edu/download/attachments/301957968/Lampinen2013.pdf?api=v2) |
+|9<br/>| <a name="konstan12"></a>Konstan, Joseph A., and John Riedl. [Recommender systems: from algorithms to user experience](https://confluence.cornell.edu/download/attachments/301957968/konstan12.pdf?api=v2). User Modeling and User-Adapted Interaction 22, no. 1-2 (2012): 101-123.|
+|10<br/>|<a name="tang16"></a>John C. Tang, Gina Venolia, and Kori Inkpen. [Meerkat and Periscope: I Stream, You Stream, Apps Stream for Live Streams](https://confluence.cornell.edu/download/attachments/301957968/tang2016.pdf?api=v2). (CHI '16), in press.|
+|11<br/>|<a name="lampinen13"></a>Lampinen, Airi, Vilma Lehtinen, Coye Cheshire, and Emmi Suhonen. (CSCW '13) [Indebtedness and reciprocity in local online exchange](https://confluence.cornell.edu/download/attachments/301957968/Lampinen2013.pdf?api=v2) |
 
 ## Additional Readings (will be updated weekly)
 | Week Number | Title |
@@ -68,6 +67,6 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 | 8<br/> | Lerman, Kristina, and Rumi Ghosh. [Information Contagion: An Empirical Study of the Spread of News on Digg and Twitter Social Networks](http://www.aaai.org/ocs/index.php/ICWSM/ICWSM10/paper/viewFile/1509/1839/). In Proceedings of the 2010 International Conference on Weblogs and Social Media. (ICWSM '10) |
 |  | Bakshy, Eytan, Solomon Messing, and Lada A. Adamic. [Exposure to ideologically diverse news and opinion on Facebook](https://confluence.cornell.edu/download/attachments/301957968/bakshy2015.pdf?api=v2). Science 348, no. 6239 (2015): 1130-1132. |
 | 9<br/> | Oestreicher-Singer, Gal, and Lior Zalmanson. [Content or community? A digital business strategy for content providers in the social age](https://en-recanati.tau.ac.il/sites/nihul_en.tau.ac.il/files/RP_277_Oestreicher-Singer.pdf). 2012. Management Information Systems Quarterly (37:2), pp. 591–616. |
-|  | Hamilton, William A., Oliver Garretson, and Andruid Kerne. [Streaming on twitch: fostering participatory communities of play within live mixed media](http://www.ideamwche.ecologylab.net/research/publications/streamingOnTwitch.pdf). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, (CHI'14).|
 |  | Cha, Meeyoung, Haewoon Kwak, Pablo Rodriguez, Yong-Yeol Ahn, and Sue Moon. [I tube, you tube, everybody tubes: analyzing the world's largest user generated content video system](http://koasas.kaist.ac.kr/bitstream/10203/24804/1/mia_imc07_sumitted.pdf). In Proceedings of the SIGCOMM conference on Internet measurement, (SIGCOMM'07).|
+| 10 | Hamilton, William A., Oliver Garretson, and Andruid Kerne. [Streaming on twitch: fostering participatory communities of play within live mixed media](http://www.ideamwche.ecologylab.net/research/publications/streamingOnTwitch.pdf). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, (CHI'14).|
  
