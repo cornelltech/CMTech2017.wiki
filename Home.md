@@ -13,7 +13,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |8<br/>|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [Quartz App](https://itunes.apple.com/us/app/quartz-news-in-a-whole-new-way/id1076683233?mt=8) (iPhone), [SmartNews](https://play.google.com/store/apps/details?id=jp.gocro.smartnews.android&hl=en) (Android) | | |
 |9<br/>|[Konstan 12](#konstan12)|Flickr, YouTube, Soundcloud, Instagram | |**[Design assignment]() due 4/11! (class presentations)**|
 |10<br/>|[Tang 16](#tang16)|YouNow, Periscope, Facebook Live, Twitch | | |
-|11<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [Via](https://ridewithvia.com/) | | Data Analysis: last day for planning feedback (4/25)|
+|11<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [Via](https://ridewithvia.com/), Shapr, [MoveMeant](https://s.tech.cornell.edu/movement/), [Shapr](http://www.shapr.co/) | | Data Analysis: last day for planning feedback (4/25)|
 |12<br/>| Class Presentations ([Data Analysis Assignment]()) | | | (Assignment due 5/9) |
 
 ## Core Readings
