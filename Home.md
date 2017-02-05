@@ -3,17 +3,17 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 | Week | Read | Services  | Who's Presenting | Assignment Due |
 |:----:|:------|:----------:|:-------------|:---------------|
 |0<br/>||||||
-|1<br/>|[Hollan 92](#hollan92)<br/>|Skype, Snapchat, Facebook Messenger, (Beam if you already have an account) | Trishala Neeraj, Chuyang Wang ([Slides](https://confluence.cornell.edu/download/attachments/340913430/CMTech%20Presentation%201.pdf))| |
+|1<br/>|[Hollan 92](#hollan92)<br/>|Skype, Snapchat, Facebook Messenger, (Beam if you already have an account) | Trishala Neeraj, Chuyang Wang ([slides](https://confluence.cornell.edu/download/attachments/340913430/CMTech%20Presentation%201.pdf))| |
 |2<br/>|[Grudin 94](#grudin94)|Slack, WhatsApp, [HouseParty](https://joinhouse.party/), Oculus Rooms, [Uber Conference](https://www.uberconference.com/)| Sindhu Babu, Roy Cohen | |
-|3<br/>|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [GoodReads](http://www.goodreads.com/), [BeerAdvocate](http://www.beeradvocate.com/), [Chamber of Secrets](http://www.cosforums.com/), [AndroidPIT](https://play.google.com/store/apps/details?id=de.androidpit.app&hl=en) (Android), [LinkedIn Groups](https://itunes.apple.com/us/app/linkedin-groups/id1015643656?mt=8) (iOS)| ||
-|4<br/>|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Quora, Scratch| ||
-|5<br/>|[Bernstein 13](#bernstein13), [Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr, Instagram| | |
-|6<br/>|[Boyd 12](#boyd12), [Ma](#ma17)|YikYak, 4chan, Whisper | | 3/7 last day for planning feedback for Assignment 1 |
-|7<br/>|[Teodoro 14](#teodoro14)|Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org| |**[Social data explorer]() assignment due 3/14!**|
-|8<br/>|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [Quartz App](https://itunes.apple.com/us/app/quartz-news-in-a-whole-new-way/id1076683233?mt=8) (iPhone), [SmartNews](https://play.google.com/store/apps/details?id=jp.gocro.smartnews.android&hl=en) (Android) | | |
-|9<br/>|[Konstan 12](#konstan12)|Flickr, YouTube, Soundcloud, Instagram | |**[Design assignment]() due 4/11! (class presentations)**|
-|10<br/>|[Tang 16](#tang16)|YouNow, Periscope, Facebook Live, Twitch | | |
-|11<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [Via](https://ridewithvia.com/), Shapr, [MoveMeant](https://s.tech.cornell.edu/movement/), [Shapr](http://www.shapr.co/) | | Data Analysis: last day for planning feedback (4/25)|
+|3<br/>|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [GoodReads](http://www.goodreads.com/), [BeerAdvocate](http://www.beeradvocate.com/), [Chamber of Secrets](http://www.cosforums.com/), [AndroidPIT](https://play.google.com/store/apps/details?id=de.androidpit.app&hl=en) (Android), [LinkedIn Groups](https://itunes.apple.com/us/app/linkedin-groups/id1015643656?mt=8) (iOS)| Zhen Liu, Frances Coronel ||
+|4<br/>|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Quora, Scratch| Joyce Zhou, Mengjiao Zhu ||
+|5<br/>|[Bernstein 13](#bernstein13), [Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr, Instagram| Evan Kesten, Noopur Parikh | |
+|6<br/>|[Boyd 12](#boyd12), [Ma](#ma17)|YikYak, 4chan, Whisper | Shanshan Zhang, Nish Kumar | 3/7 last day for planning feedback for Assignment 1 |
+|7<br/>|[Teodoro 14](#teodoro14)|Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org| Yan Jiang, Andrew Mendez |**[Social data explorer]() assignment due 3/14!**|
+|8<br/>|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [Quartz App](https://itunes.apple.com/us/app/quartz-news-in-a-whole-new-way/id1076683233?mt=8) (iPhone), [SmartNews](https://play.google.com/store/apps/details?id=jp.gocro.smartnews.android&hl=en) (Android) | Suzie-May Ogunseitan, Gautam Chheda | |
+|9<br/>|[Konstan 12](#konstan12)|Flickr, YouTube, Soundcloud, Instagram | Clara Shim, Lannie Yulan Miao |**[Design assignment]() due 4/11! (class presentations)**|
+|10<br/>|[Tang 16](#tang16)|YouNow, Periscope, Facebook Live, Twitch | Zexi Liu, Jui-Chun Chien | |
+|11<br/>|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [Via](https://ridewithvia.com/), Shapr, [MoveMeant](https://s.tech.cornell.edu/movement/), [Shapr](http://www.shapr.co/) | Carolina Peisch, Chumeng Xu | Data Analysis: last day for planning feedback (4/25)|
 |12<br/>| Class Presentations ([Data Analysis Assignment]()) | | | (Assignment due 5/9) |
 
 ## Core Readings
