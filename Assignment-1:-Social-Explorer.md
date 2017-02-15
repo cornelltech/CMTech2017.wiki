@@ -46,6 +46,10 @@ You are allowed to use any piece of code from external sources (e.g. Github proj
 * Appropriately cite the original code (add a comment in all relevant code files, and include citations in your submission).
 * May sure use rights for the code are appropriate (if you want to use the same code in your Social Media application).
 
+## Sample submission from last year
+
+Note that last year the report's requirements were slightly different but [this paper from Hannah and Thomas]() will give you a good example of the expected service/application to be build.
+
 ## Some resources (in Python):
 Twitter: http://www.tweepy.org/
 
