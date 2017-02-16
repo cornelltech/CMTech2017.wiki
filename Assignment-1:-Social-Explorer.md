@@ -48,7 +48,7 @@ You are allowed to use any piece of code from external sources (e.g. Github proj
 
 ## Sample submission from last year
 
-Note that last year the report's requirements were slightly different but [this paper from Hannah and Thomas]() will give you a good example of the expected service/application to be build.
+Note that last year the report's requirements were slightly different but [this paper from Hannah and Thomas](https://confluence.cornell.edu/download/attachments/340913430/Hannah%20Thomas%20report.pdf) will give you a good example of the expected service/application to be build.
 
 ## Some resources (in Python):
 Twitter: http://www.tweepy.org/
