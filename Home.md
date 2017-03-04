@@ -4,7 +4,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |:----:|:------|:----------:|:-------------|:---------------|
 |0<br/>||||||
 |1<br/>|[Hollan 92](#hollan92)<br/>|Skype, Snapchat, Facebook Messenger, (Beam if you already have an account) | Trishala Neeraj, Chuyang Wang ([slides](https://confluence.cornell.edu/download/attachments/340913430/CMTech%20Presentation%201.pdf))| |
-|2<br/>|[Grudin 94](#grudin94)|Slack, WhatsApp, [HouseParty](https://joinhouse.party/), Oculus Rooms, [Uber Conference](https://www.uberconference.com/)| Sindhu Babu, Roy Cohen | |
+|2<br/>|[Grudin 94](#grudin94)|Slack, WhatsApp, [HouseParty](https://joinhouse.party/), Oculus Rooms, [Uber Conference](https://www.uberconference.com/)| Sindhu Babu, Roy Cohen ([slides](https://confluence.cornell.edu/download/attachments/340913430/presentation-week2.pdf)) | |
 |3<br/>|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [GoodReads](http://www.goodreads.com/), [BeerAdvocate](http://www.beeradvocate.com/), [Chamber of Secrets](http://www.cosforums.com/), [AndroidPIT](https://play.google.com/store/apps/details?id=de.androidpit.app&hl=en) (Android), [LinkedIn Groups](https://itunes.apple.com/us/app/linkedin-groups/id1015643656?mt=8) (iOS)| Zhen Liu, Frances Coronel ||
 |4<br/>|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Quora, [Scratch](https://scratch.mit.edu/) | Joyce Zhou, Mengjiao Zhu ||
 |5<br/>|[Bernstein 13](#bernstein13), [Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr, Instagram| Evan Kesten, Noopur Parikh | |
