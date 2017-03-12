@@ -48,7 +48,6 @@ Teams should test their presentation including audio *before* class time on Apri
 
 ### Examples
 
-Here are a few good examples of submissions from the previous year: 
+Here are a few good examples of submissions from previous years. Noe of these is perfect; make sure you refer to the requirements above! 
 
 * [Beacon app](https://confluence.cornell.edu/download/attachments/301957968/assignment2_example1.pdf?api=v2)
-* [Tippin](https://confluence.cornell.edu/download/attachments/301957968/assignment2_example2.pdf?api=v2)
