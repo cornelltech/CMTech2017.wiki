@@ -50,7 +50,6 @@ Teams should test their presentation including audio *before* class time on Apri
 
 Here are a few good examples of submissions from previous years. Noe of these is perfect; make sure you refer to the requirements above! 
 
-* [Beacon app](https://confluence.cornell.edu/download/attachments/301957968/assignment2_example1.pdf)
 * [Cker](https://confluence.cornell.edu/download/attachments/340913430/assign%202%20Claire%20Shreyas.pdf)
 * [Artify](https://confluence.cornell.edu/download/attachments/340913430/assign%202%20Hannah%20Omri.pdf)
 * [Tap](https://confluence.cornell.edu/download/attachments/340913430/assign%202%20Rishav%20Zaid.pdf)
