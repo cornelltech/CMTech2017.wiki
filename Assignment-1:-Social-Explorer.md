@@ -2,7 +2,7 @@
 
 ## Submission Instructions:
 * Email Xiao a the report PDF by the due date (one per team).
-* Separately, and individually, email Xiao a peer grade evaluating your partner's performance on this task.
+* Separately, and individually, submit a peer grade evaluating your partner's performance on this task through [this link](https://goo.gl/forms/eQIR1XljmVzbICmB3).
 
 * This is a team (pair) submission. You can pair with whomever you wish. Note: for assignments 2 and 3 you will be asked to pair up with a different person, so take that into account. 
 
