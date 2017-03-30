@@ -36,6 +36,7 @@ You may use your HCI project as inspiration or source for this project, but it h
    * [Balsamiq](http://www.balsamiq.com/)
    * [Proto.io](https://proto.io/)
    * [Origami](http://origami.design/)
+   * [Marvel](https://marvelapp.com/)
 
 ### Allowed Reusable Materials
 You are allowed to use any visual, icon, or picture from other sources in your work as long as they are in supporting role. In other words, don’t copy other people’s designs, but feel free to borrow minor visual elements.
