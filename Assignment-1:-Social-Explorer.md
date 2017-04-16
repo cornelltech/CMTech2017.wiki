@@ -15,7 +15,7 @@ The goal of this assignment is to make you familiar with using connective media 
 Instead, you are asked to create a social exploration service: a service that can summarize, compare, filter, rank, extend, or do other actions that enrich the information you get from connective/social media services in an interesting way.
 
 ### Requirements
-* Must get user credentials (via OAuth) from a multiple users authorizing you to access data in at least one service or resource. 
+* Must get user credentials (via OAuth) from multiple users authorizing you to access data in at least one service or resource. 
 * Must perform some interesting augmentation, summarization or other actions for each user’s data. To give some examples for such actions:
     * Getting a user's set of Twitter followers and their connections, running community detection their followers, and getting Pinterest images that best match each of these community. 
     * Looking up all of a user’s Facebook photos and creating a list of how many photos are tagged with each location; getting tweets from that location.
