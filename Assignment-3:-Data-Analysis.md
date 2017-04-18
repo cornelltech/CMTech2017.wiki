@@ -61,9 +61,9 @@ You may use any data you wish — existing data, data you retrieve from the Web 
 
 ### Examples
  
-* [Gowalla](https://confluence.cornell.edu/download/attachments/301957968/assgn3_ex1.pdf?api=v2)
-* [RateBeer](https://confluence.cornell.edu/download/attachments/301957968/assgn3_ex2.pdf?api=v2)
-* [Instagram](https://confluence.cornell.edu/download/attachments/301957968/assgn3_ex3.pdf?api=v2)
+* ['Meforming' on AirBnB](https://confluence.cornell.edu/download/attachments/340913430/Harrison%2C%20Hannah.pdf)
+* [Nudges among Amazon Movie Users](https://confluence.cornell.edu/download/attachments/340913430/Thomas%2C%20Hsiao-Ching.pdf)
+
 
 ### Some Inspiration: projects and resources
 
