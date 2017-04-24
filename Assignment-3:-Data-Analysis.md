@@ -58,8 +58,9 @@ You may use any data you wish — existing data, data you retrieve from the Web 
    * Government data: [census](http://opportunity.census.gov/), [DataUSA](http://datausa.io/)
    * [NYC Open data](https://nycopendata.socrata.com/)
    * [Fragile Families Challenge](http://www.fragilefamilieschallenge.org/) (*2.5 bonus points* if you meaningfully use this new dataset)
+   * [Yahoo News Annotated Comments Corpus](https://webscope.sandbox.yahoo.com/catalog.php?datatype=l&did=83) (see description [here](https://yahooresearch.tumblr.com/post/159942008511/researching-the-definition-of-good-online), also see [other Yahoo datasets](https://webscope.sandbox.yahoo.com/))
 
-### Examples
+### Examples from previous years
  
 * ['Meforming' on AirBnB](https://confluence.cornell.edu/download/attachments/340913430/Harrison%2C%20Hannah.pdf)
 * [Nudges among Amazon Movie Users](https://confluence.cornell.edu/download/attachments/340913430/Thomas%2C%20Hsiao-Ching.pdf)
@@ -77,4 +78,5 @@ You may use any data you wish — existing data, data you retrieve from the Web 
 * Grinberg, Nir, Mor Naaman, Blake Shaw, and Gilad Lotan. [Extracting Diurnal Patterns of Real World Activity from Social Media](http://www.nirg.net/papers/grinberg-icwsm2013-extracting.pdf). (ICWSM 2013).
 * Kittur, Aniket, Bongwon Suh, Bryan A. Pendleton, and Ed H. Chi. [He says, she says: conflict and coordination in Wikipedia](https://www.researchgate.net/profile/Ed_Chi/publication/200772986_He_Says_She_Says_Conflict_and_Coordination_in_Wikipedia/links/09e4150f999ef88a15000000.pdf). (CHI 2007).
 * Chancellor, Stevie, Jessica Annette Pater, Trustin A. Clear, Eric Gilbert, and Munmun De Choudhury. [#thyghgapp: Instagram Content Moderation and Lexical Variation in Pro-Eating Disorder Communities](http://www.munmund.net/pubs/cscw16_thyghgapp.pdf). (CSCW 2016).
-* More coming
+* Hodas, N. O.; Kooti, F.; and Lerman, K. [Friendship Paradox Redux: Your Friends Are More Interesting Than You](http://arxiv.org/abs/1304.3480) (ICWSM 2013)
+* Funda Kivran-Swaine, Samuel Brody, Mor Naaman. [Effects of Gender and Tie Strength on Twitter Interactions](https://people.jacobs.cornell.edu/mor/publications/thegoods/KivranSwaine_1stMonday_EffectsGenderTwitterInteractions.pdf) (First Monday)
